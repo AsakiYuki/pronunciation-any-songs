@@ -1,5 +1,6 @@
 {
   "name": "cider-pronunciation-any-songs",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

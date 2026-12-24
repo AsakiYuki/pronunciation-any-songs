@@ -64,3 +64,7 @@ bun run deploy   # builds and copies into ~/.config/cider/plugins
 ```
 
 `src/plugin.js` hooks Cider's lyrics store; `src/romanize.js` detects the language and maps readings onto lines and words.
+
+## License
+
+[MIT](LICENSE). The built plugin bundles es-hangul, also MIT ([notice](THIRD_PARTY_LICENSES)).
