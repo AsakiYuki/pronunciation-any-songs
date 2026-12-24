@@ -1,0 +1,17 @@
+{
+  "name": "cider-pronunciation-any-songs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "build": "bun build src/plugin.js --minify --format=esm --outfile=plugin/plugin.js",
+    "deploy": "bun run build && mkdir -p ~/.config/cider/plugins/com.asakiyuki.pronunciation && cp plugin/plugin.yml plugin/plugin.js ~/.config/cider/plugins/com.asakiyuki.pronunciation/"
+  },
+  "dependencies": {
+    "es-hangul": "2.4.0"
+  },
+  "devDependencies": {
+    "pinia": "^4.1.1",
+    "vue": "^3.5.48"
+  }
+}
