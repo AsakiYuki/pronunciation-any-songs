@@ -4,7 +4,7 @@ name: Pronunciation Any Songs
 description: Adds romaji, pinyin and Korean romanization to lyrics that have none.
 version: 1.0.0
 author: asakiyuki
-repo: ""
+repo: https://github.com/AsakiYuki/pronunciation-any-songs
 pluginKitVersion: "4"
 entry:
   plugin.js:
